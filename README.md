@@ -1,3 +1,5 @@
+Custom Repo: https://raw.githubusercontent.com/craptooth/deadrabbitsdice/refs/heads/main/repo.json
+
 # Dead Rabbits Dice
 
 A [Dalamud](https://github.com/goatcorp/Dalamud) plugin for FFXIV that runs a "get as close as you can" dice game and handles the bookkeeping for the dealer.
@@ -155,18 +157,6 @@ Careful, {player}! You're {diff} away from {winning}. Stop now and collect {near
 **A player's roll was ignored.** Check the log. It reports when a die isn't allowed or has hit its use limit.
 
 **Nothing gets posted in chat.** You must be logged in to a character. Lines are also spaced out by the delay setting, so they appear one at a time.
-
----
-
-## Building
-
-Requirements: the **.NET 10 SDK** and a Dalamud API 15 install (run XIVLauncher once).
-
-```
-dotnet build -c Release
-```
-
-The project uses `Dalamud.NET.Sdk/15.0.0`, which supplies the Dalamud references and packaging.
 
 ---
 
