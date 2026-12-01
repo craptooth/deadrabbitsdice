@@ -6,7 +6,7 @@ A [Dalamud](https://github.com/goatcorp/Dalamud) plugin for FFXIV that runs a "g
 
 The dealer rolls a hidden target with `/random 100`. A chosen player then tries to reach that number by rolling a limited set of dice, within a limited number of rolls. After every roll, the plugin adds up the player's total and announces the target, the total, and the rolls left in Say or Party chat.
 
-**By Malodorous Fang** · Command: `/deaddice` · Dalamud API 15
+**By Malodorous Fang**
 
 ---
 
