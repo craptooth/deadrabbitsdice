@@ -8,8 +8,6 @@ The dealer rolls a hidden target with `/random 100`. A chosen player then tries 
 
 **By Malodorous Fang** · Command: `/deaddice` · Dalamud API 15
 
-> **Status:** This plugin has not been verified in-game yet. Roll detection depends on the game's English roll message format, so test it before running a real game. See [Troubleshooting](#troubleshooting).
-
 ---
 
 ## Features
@@ -44,18 +42,6 @@ The dealer rolls a hidden target with `/random 100`. A chosen player then tries 
 | Dealer presses **Stop game** | Game ends with no message |
 
 The **near-win zone** is the range just *under* the winning number. For example, with a target of 80 and a range of 10, totals from 70 to 79 are in the zone.
-
----
-
-## Installation
-
-Dead Rabbits Dice is not on the official plugin repository (see [Notes](#notes)), so you install it as a dev plugin.
-
-1. Build the plugin, or download a release (see [Building](#building)).
-2. In game, type `/xlsettings` and open the **Experimental** tab.
-3. Under **Dev Plugin Locations**, add the folder containing `DeadRabbitsDice.dll`, or the DLL itself. Save.
-4. Type `/xlplugins`, go to **Dev Tools > Installed Dev Plugins**, and enable **Dead Rabbits Dice**.
-5. Type `/deaddice` to open the window.
 
 ---
 
