@@ -20,6 +20,6 @@
     "DownloadLinkTesting": "https://github.com/craptooth/DeadRabbitsDice/releases/download/v1.0.0.0/latest.zip",
     "AcceptsFeedback": true,
     "Tags": ["dice", "gambling", "minigame", "roleplay"],
-    "IconURL": "https://raw.githubusercontent.com/craptooth/DeadRabbitsDice/refs/heads/master/DeadDice.png",
+    "IconURL": "https://raw.githubusercontent.com/craptooth/deadrabbitsdice/refs/heads/main/DeadDice.png",
   },
 ]
