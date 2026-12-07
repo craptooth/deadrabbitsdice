@@ -9,7 +9,6 @@
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/craptooth/DeadRabbitsDice",
     "DalamudApiLevel": 15,
-    "Changelog": "Fixed some bullshit.",
     "LoadRequiredState": 0,
     "LoadSync": false,
     "CanUnloadAsync": false,
